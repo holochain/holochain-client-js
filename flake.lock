@@ -53,16 +53,16 @@
     "holochain": {
       "flake": false,
       "locked": {
-        "lastModified": 1793592995,
-        "narHash": "sha256-wrkB4h4nsGWlrFAKx+0bxE5fpffrNcBrBYeWoHSsKZE=",
+        "lastModified": 1795412300,
+        "narHash": "sha256-1gXBgBxqzSudTHmEEyoWv0R+fGORF2mRDoMI34lILe0=",
         "owner": "holochain",
         "repo": "holochain",
-        "rev": "b684a68b541487e08b356f229a5f7a58ad0f9b13",
+        "rev": "51fb7a23833625ab11ba8833fe902abfeb9a1ed4",
         "type": "github"
       },
       "original": {
         "owner": "holochain",
-        "ref": "holochain-0.8.0-dev.14",
+        "ref": "holochain-0.8.0-dev.16",
         "repo": "holochain",
         "type": "github"
       }
@@ -79,11 +79,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1793625148,
-        "narHash": "sha256-YsxdkNbhQ02NDm2F9opmpRfmuE1B7jAtEPUtk3+ehE4=",
+        "lastModified": 1795426197,
+        "narHash": "sha256-NrlXN5JzFnVnabVTCDMIDSLSv6E5oZjqh823YsjQJXs=",
         "owner": "holochain",
         "repo": "holonix",
-        "rev": "be4a782e340c34295171429cee78d941d8c9bcb8",
+        "rev": "2b82798570b03acf3b7323452454e059bd9c4de6",
         "type": "github"
       },
       "original": {
