@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## \[[0.21.2](https://github.com/holochain/holochain-client-js/compare/v0.21.1...v0.21.2)\] - 2026-12-03
+
+### Features
+
+- Upgrade to holochain v0.7.2
+
 ## \[[0.21.1](https://github.com/holochain/holochain-client-js/compare/v0.21.1-rc.0...v0.21.1)\] - 2026-10-14
 
 ### Miscellaneous Tasks
