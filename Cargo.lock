@@ -361,9 +361,9 @@ checksum = "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
 
 [[package]]
 name = "hdi"
-version = "0.8.2"
+version = "0.8.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5d3cb0e3636e55a5be6120a4bc3a53452482acea39324314596875f502602e67"
+checksum = "588ee218c4b9392134658eda607591fb29b343d529da87f5f49d88776b897f03"
 dependencies = [
  "getrandom",
  "hdk_derive",
@@ -381,9 +381,9 @@ dependencies = [
 
 [[package]]
 name = "hdk"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d0b68ecdb878ab216d7a610a2cba60b6d52e3dbee78931eb995db5523fdbd5e9"
+checksum = "458d4c1b038c00d519766526d0dbe471738e65458290ed36dab557af0f089b2e"
 dependencies = [
  "getrandom",
  "hdi",
@@ -399,9 +399,9 @@ dependencies = [
 
 [[package]]
 name = "hdk_derive"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c4d00fcc56dadeaae10671f0f730d998c5aed52bd026dbd31d0ef0e5fbbfdc95"
+checksum = "2ce95e53662b7c3fd48b44f5ca0d39bc090443c4ac69c17c6bb91c0f1126cbdc"
 dependencies = [
  "darling",
  "heck",
@@ -421,9 +421,9 @@ checksum = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
 
 [[package]]
 name = "holo_hash"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7e02ed90c2ee6df51cf1d54ff3b5f748f3e899b6e27b6648c5adc34aaaf48569"
+checksum = "195a16ad9c5d8d6f1f15f9c92352e559be772b9c5010b9637117aa16fb9d8648"
 dependencies = [
  "base64",
  "blake2b_simd",
@@ -441,9 +441,9 @@ dependencies = [
 
 [[package]]
 name = "holochain_integrity_types"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8af4a5cd397ce57e7f5fb53b708ab92d9c17cda3e30d2309ea58f4353009e60a"
+checksum = "6b156d98bdd5e66ea67259357679e81908ada09e390bf8d3b1067594c8c8609f"
 dependencies = [
  "holo_hash",
  "holochain_secure_primitive",
@@ -458,9 +458,9 @@ dependencies = [
 
 [[package]]
 name = "holochain_nonce"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e245a291d3436472d1f4423bf25fdc1ad520066abe43ff34cca6245c6c7fe64a"
+checksum = "e3cd19c8f0a4c2fe275e0808c13589fb07098093fca5c166ea7fd6ca822385ce"
 dependencies = [
  "getrandom",
  "holochain_secure_primitive",
@@ -470,9 +470,9 @@ dependencies = [
 
 [[package]]
 name = "holochain_secure_primitive"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "58021a9ce81d96eae6eaac94537ad24b39851f8fba7bd2ccdd9e114d5f7a7d8d"
+checksum = "1d95fd72e620d7126ca427da0daa0d59e64c30fe06e64a66a67ec6c4854c992e"
 dependencies = [
  "paste",
  "serde",
@@ -506,9 +506,9 @@ dependencies = [
 
 [[package]]
 name = "holochain_timestamp"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9e865b9c22137718bb718f365e638adc786af55da3925b5635953ea8fa46b464"
+checksum = "0d3158897b7861030aa505d54355f5a9b527f2e7f888a6f19f35c0a80b9b1c13"
 dependencies = [
  "chrono",
  "serde",
@@ -516,9 +516,9 @@ dependencies = [
 
 [[package]]
 name = "holochain_util"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "170079f52ee2c4e412b64f30ebf986b22bc3c32981fc1ba1c0c68aeb2a4aee09"
+checksum = "c57af72b57e29dbda15f748012dc853ebc11c60503a1941b74aa7c18007b5cda"
 dependencies = [
  "cfg-if",
  "colored",
@@ -554,9 +554,9 @@ dependencies = [
 
 [[package]]
 name = "holochain_zome_types"
-version = "0.7.2"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d7998dddf760020143ee020208a0e18e353600b445ec9410a8445860628b1ca3"
+checksum = "022643b6591d5176bc2115a2bb7de845b8ae6bfe7ba0d4cc1b303983d6d9f7ac"
 dependencies = [
  "derive_more",
  "holo_hash",
